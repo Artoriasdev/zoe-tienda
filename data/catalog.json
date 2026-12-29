@@ -1,0 +1,1745 @@
+{
+  "_note": "Catálogo ficticio de Zoe (moda mujer · colección verano). Todos los productos y precios son inventados.",
+  "collection": "Verano",
+  "stations": [
+    {
+      "id": "perchero-1",
+      "label": "Vestidos de verano"
+    },
+    {
+      "id": "perchero-2",
+      "label": "Blusas y camisas"
+    },
+    {
+      "id": "perchero-3",
+      "label": "Tops y camisetas"
+    },
+    {
+      "id": "perchero-4",
+      "label": "Faldas"
+    },
+    {
+      "id": "perchero-5",
+      "label": "Shorts"
+    },
+    {
+      "id": "perchero-6",
+      "label": "Pantalones ligeros"
+    },
+    {
+      "id": "perchero-7",
+      "label": "Monos y conjuntos"
+    },
+    {
+      "id": "perchero-8",
+      "label": "Kimonos y pareos"
+    },
+    {
+      "id": "perchero-9",
+      "label": "Trajes de baño"
+    },
+    {
+      "id": "perchero-10",
+      "label": "Denim ligero"
+    },
+    {
+      "id": "perchero-11",
+      "label": "Chaquetas ligeras"
+    },
+    {
+      "id": "perchero-12",
+      "label": "Accesorios de verano"
+    },
+    {
+      "id": "perchero-13",
+      "label": "Ropa deportiva"
+    },
+    {
+      "id": "perchero-14",
+      "label": "Básicos"
+    },
+    {
+      "id": "perfumeria",
+      "label": "Perfumería"
+    },
+    {
+      "id": "bolsos",
+      "label": "Bolsos"
+    },
+    {
+      "id": "zapatos",
+      "label": "Zapatos"
+    },
+    {
+      "id": "probador-1",
+      "label": "Probador 1",
+      "note": "Aquí podrás probarte las prendas de tu bolsa."
+    },
+    {
+      "id": "probador-2",
+      "label": "Probador 2",
+      "note": "Aquí podrás probarte las prendas de tu bolsa."
+    },
+    {
+      "id": "probador-3",
+      "label": "Probador 3",
+      "note": "Aquí podrás probarte las prendas de tu bolsa."
+    },
+    {
+      "id": "caja",
+      "label": "Caja"
+    }
+  ],
+  "items": [
+    {
+      "id": "zoe-0001",
+      "name": "Vestido midi de lino",
+      "category": "vestidos",
+      "price": 59.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "arena",
+          "hex": "#d8c3a5"
+        },
+        {
+          "name": "verde",
+          "hex": "#4f6f52"
+        }
+      ],
+      "rackId": "perchero-1",
+      "shape": "dress",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0002",
+      "name": "Vestido camisero de rayas",
+      "category": "vestidos",
+      "price": 49.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "celeste",
+          "hex": "#9bbbd4"
+        },
+        {
+          "name": "crema",
+          "hex": "#efe6d2"
+        }
+      ],
+      "rackId": "perchero-1",
+      "shape": "dress",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0003",
+      "name": "Vestido corto floral de tirantes",
+      "category": "vestidos",
+      "price": 39.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "rosa",
+          "hex": "#e3a8a8"
+        },
+        {
+          "name": "amarillo",
+          "hex": "#f2cf5b"
+        },
+        {
+          "name": "coral",
+          "hex": "#ee7d6b"
+        }
+      ],
+      "rackId": "perchero-1",
+      "shape": "dress",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0004",
+      "name": "Blusa de lino oversize",
+      "category": "blusas",
+      "price": 39.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "arena",
+          "hex": "#d8c3a5"
+        },
+        {
+          "name": "celeste",
+          "hex": "#9bbbd4"
+        }
+      ],
+      "rackId": "perchero-2",
+      "shape": "shirt",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0005",
+      "name": "Camisa de rayas manga corta",
+      "category": "blusas",
+      "price": 35.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "celeste",
+          "hex": "#9bbbd4"
+        },
+        {
+          "name": "crema",
+          "hex": "#efe6d2"
+        }
+      ],
+      "rackId": "perchero-2",
+      "shape": "tshirt",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0006",
+      "name": "Blusa campesina bordada",
+      "category": "blusas",
+      "price": 34.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "crema",
+          "hex": "#efe6d2"
+        },
+        {
+          "name": "menta",
+          "hex": "#a8d8c3"
+        }
+      ],
+      "rackId": "perchero-2",
+      "shape": "tshirt",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0007",
+      "name": "Top de punto de tirantes",
+      "category": "tops",
+      "price": 17.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "coral",
+          "hex": "#ee7d6b"
+        },
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "rackId": "perchero-3",
+      "shape": "tank",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0008",
+      "name": "Camiseta de algodón entallada",
+      "category": "tops",
+      "price": 14.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "amarillo",
+          "hex": "#f2cf5b"
+        },
+        {
+          "name": "lila",
+          "hex": "#b9a4d8"
+        }
+      ],
+      "rackId": "perchero-3",
+      "shape": "tshirt",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0009",
+      "name": "Crop top anudado",
+      "category": "tops",
+      "price": 19.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "turquesa",
+          "hex": "#3fb7b0"
+        },
+        {
+          "name": "amarillo",
+          "hex": "#f2cf5b"
+        },
+        {
+          "name": "rosa",
+          "hex": "#e3a8a8"
+        }
+      ],
+      "rackId": "perchero-3",
+      "shape": "tank",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0010",
+      "name": "Falda midi plisada ligera",
+      "category": "faldas",
+      "price": 39.9,
+      "currency": "USD",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "menta",
+          "hex": "#a8d8c3"
+        },
+        {
+          "name": "negro",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "coral",
+          "hex": "#ee7d6b"
+        }
+      ],
+      "rackId": "perchero-4",
+      "shape": "skirt",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0011",
+      "name": "Minifalda vaquera",
+      "category": "faldas",
+      "price": 29.9,
+      "currency": "USD",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "denim",
+          "hex": "#7f9cc0"
+        },
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        }
+      ],
+      "rackId": "perchero-4",
+      "shape": "skirt",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0012",
+      "name": "Falda pareo de lino",
+      "category": "faldas",
+      "price": 35.9,
+      "currency": "USD",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "arena",
+          "hex": "#d8c3a5"
+        },
+        {
+          "name": "verde",
+          "hex": "#4f6f52"
+        }
+      ],
+      "rackId": "perchero-4",
+      "shape": "skirt",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0013",
+      "name": "Short de lino tiro alto",
+      "category": "shorts",
+      "price": 29.9,
+      "currency": "USD",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "arena",
+          "hex": "#d8c3a5"
+        },
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "verde",
+          "hex": "#4f6f52"
+        }
+      ],
+      "rackId": "perchero-5",
+      "shape": "shorts",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0014",
+      "name": "Short vaquero deshilachado",
+      "category": "shorts",
+      "price": 27.9,
+      "currency": "USD",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "denim",
+          "hex": "#7f9cc0"
+        },
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        }
+      ],
+      "rackId": "perchero-5",
+      "shape": "shorts",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0015",
+      "name": "Bermuda fluida",
+      "category": "shorts",
+      "price": 32.9,
+      "currency": "USD",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "turquesa",
+          "hex": "#3fb7b0"
+        },
+        {
+          "name": "crema",
+          "hex": "#efe6d2"
+        }
+      ],
+      "rackId": "perchero-5",
+      "shape": "shorts",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0016",
+      "name": "Pantalón palazzo de lino",
+      "category": "pantalones",
+      "price": 45.9,
+      "currency": "USD",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "arena",
+          "hex": "#d8c3a5"
+        },
+        {
+          "name": "marino",
+          "hex": "#1f2a44"
+        }
+      ],
+      "rackId": "perchero-6",
+      "shape": "pants",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0017",
+      "name": "Pantalón de lino con cordón",
+      "category": "pantalones",
+      "price": 39.9,
+      "currency": "USD",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "beige",
+          "hex": "#cbb994"
+        },
+        {
+          "name": "verde",
+          "hex": "#4f6f52"
+        }
+      ],
+      "rackId": "perchero-6",
+      "shape": "pants",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0018",
+      "name": "Pantalón culotte estampado",
+      "category": "pantalones",
+      "price": 42.9,
+      "currency": "USD",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "coral",
+          "hex": "#ee7d6b"
+        },
+        {
+          "name": "azul",
+          "hex": "#2f4b7c"
+        }
+      ],
+      "rackId": "perchero-6",
+      "shape": "pants",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0019",
+      "name": "Mono largo de tirantes",
+      "category": "monos",
+      "price": 59.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "negro",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "verde",
+          "hex": "#4f6f52"
+        },
+        {
+          "name": "coral",
+          "hex": "#ee7d6b"
+        }
+      ],
+      "rackId": "perchero-7",
+      "shape": "jumpsuit",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0020",
+      "name": "Mono de lino con cinturón",
+      "category": "monos",
+      "price": 64.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "arena",
+          "hex": "#d8c3a5"
+        },
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        }
+      ],
+      "rackId": "perchero-7",
+      "shape": "jumpsuit",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0021",
+      "name": "Mono estampado tropical",
+      "category": "monos",
+      "price": 54.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "turquesa",
+          "hex": "#3fb7b0"
+        },
+        {
+          "name": "amarillo",
+          "hex": "#f2cf5b"
+        }
+      ],
+      "rackId": "perchero-7",
+      "shape": "jumpsuit",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0022",
+      "name": "Kimono de gasa",
+      "category": "playa",
+      "price": 34.9,
+      "currency": "USD",
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "coral",
+          "hex": "#ee7d6b"
+        },
+        {
+          "name": "turquesa",
+          "hex": "#3fb7b0"
+        },
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        }
+      ],
+      "rackId": "perchero-8",
+      "shape": "kimono",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0023",
+      "name": "Pareo estampado",
+      "category": "playa",
+      "price": 22.9,
+      "currency": "USD",
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "turquesa",
+          "hex": "#3fb7b0"
+        },
+        {
+          "name": "amarillo",
+          "hex": "#f2cf5b"
+        },
+        {
+          "name": "rosa",
+          "hex": "#e3a8a8"
+        }
+      ],
+      "rackId": "perchero-8",
+      "shape": "pareo",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0024",
+      "name": "Kimono corto bordado",
+      "category": "playa",
+      "price": 39.9,
+      "currency": "USD",
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "crema",
+          "hex": "#efe6d2"
+        },
+        {
+          "name": "menta",
+          "hex": "#a8d8c3"
+        }
+      ],
+      "rackId": "perchero-8",
+      "shape": "kimono",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0025",
+      "name": "Bikini de triángulo",
+      "category": "bano",
+      "price": 27.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "coral",
+          "hex": "#ee7d6b"
+        },
+        {
+          "name": "negro",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "turquesa",
+          "hex": "#3fb7b0"
+        }
+      ],
+      "rackId": "perchero-9",
+      "shape": "bikini",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0026",
+      "name": "Bañador entero con escote",
+      "category": "bano",
+      "price": 35.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "negro",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "rojo",
+          "hex": "#b03a2e"
+        },
+        {
+          "name": "azul",
+          "hex": "#2f4b7c"
+        }
+      ],
+      "rackId": "perchero-9",
+      "shape": "swimsuit",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0027",
+      "name": "Bikini de tiro alto",
+      "category": "bano",
+      "price": 32.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "amarillo",
+          "hex": "#f2cf5b"
+        },
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "verde",
+          "hex": "#4f6f52"
+        }
+      ],
+      "rackId": "perchero-9",
+      "shape": "bikini",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0028",
+      "name": "Jeans mom claros",
+      "category": "denim",
+      "price": 45.9,
+      "currency": "USD",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "celeste",
+          "hex": "#9bbbd4"
+        },
+        {
+          "name": "denim",
+          "hex": "#7f9cc0"
+        }
+      ],
+      "rackId": "perchero-10",
+      "shape": "pants",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0029",
+      "name": "Jeans wide leg claros",
+      "category": "denim",
+      "price": 49.9,
+      "currency": "USD",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "celeste",
+          "hex": "#9bbbd4"
+        },
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        }
+      ],
+      "rackId": "perchero-10",
+      "shape": "pants",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0030",
+      "name": "Chaqueta vaquera ligera",
+      "category": "denim",
+      "price": 49.9,
+      "currency": "USD",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "celeste",
+          "hex": "#9bbbd4"
+        },
+        {
+          "name": "denim",
+          "hex": "#7f9cc0"
+        }
+      ],
+      "rackId": "perchero-10",
+      "shape": "jacket",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0031",
+      "name": "Blazer de lino",
+      "category": "chaquetas",
+      "price": 74.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "arena",
+          "hex": "#d8c3a5"
+        },
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "verde",
+          "hex": "#4f6f52"
+        }
+      ],
+      "rackId": "perchero-11",
+      "shape": "blazer",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0032",
+      "name": "Cazadora vaquera cropped",
+      "category": "chaquetas",
+      "price": 55.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "celeste",
+          "hex": "#9bbbd4"
+        },
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        }
+      ],
+      "rackId": "perchero-11",
+      "shape": "jacket",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0033",
+      "name": "Bomber satinada ligera",
+      "category": "chaquetas",
+      "price": 59.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "menta",
+          "hex": "#a8d8c3"
+        },
+        {
+          "name": "rosa",
+          "hex": "#e3a8a8"
+        }
+      ],
+      "rackId": "perchero-11",
+      "shape": "jacket",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0034",
+      "name": "Sombrero de paja de ala ancha",
+      "category": "accesorios",
+      "price": 24.9,
+      "currency": "USD",
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "paja",
+          "hex": "#d9bf8c"
+        },
+        {
+          "name": "natural",
+          "hex": "#e6d7b8"
+        }
+      ],
+      "rackId": "perchero-12",
+      "shape": "hat",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0035",
+      "name": "Gafas de sol redondas",
+      "category": "accesorios",
+      "price": 19.9,
+      "currency": "USD",
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "negro",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "carey",
+          "hex": "#8a5a2b"
+        },
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        }
+      ],
+      "rackId": "perchero-12",
+      "shape": "sunglasses",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0036",
+      "name": "Cinturón trenzado de rafia",
+      "category": "accesorios",
+      "price": 15.9,
+      "currency": "USD",
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "natural",
+          "hex": "#e6d7b8"
+        },
+        {
+          "name": "camel",
+          "hex": "#b07d4b"
+        }
+      ],
+      "rackId": "perchero-12",
+      "shape": "belt",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0037",
+      "name": "Top deportivo",
+      "category": "deportiva",
+      "price": 19.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "rosa",
+          "hex": "#e3a8a8"
+        },
+        {
+          "name": "negro",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "turquesa",
+          "hex": "#3fb7b0"
+        }
+      ],
+      "rackId": "perchero-13",
+      "shape": "tank",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0038",
+      "name": "Biker shorts sin costuras",
+      "category": "deportiva",
+      "price": 22.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "negro",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "gris",
+          "hex": "#8a8a8a"
+        },
+        {
+          "name": "lila",
+          "hex": "#b9a4d8"
+        }
+      ],
+      "rackId": "perchero-13",
+      "shape": "shorts",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0039",
+      "name": "Camiseta técnica ligera",
+      "category": "deportiva",
+      "price": 24.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "coral",
+          "hex": "#ee7d6b"
+        }
+      ],
+      "rackId": "perchero-13",
+      "shape": "tshirt",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0040",
+      "name": "Camiseta de tirantes",
+      "category": "basicos",
+      "price": 9.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "negro",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "crema",
+          "hex": "#efe6d2"
+        }
+      ],
+      "rackId": "perchero-14",
+      "shape": "tank",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0041",
+      "name": "Body de algodón",
+      "category": "basicos",
+      "price": 14.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "negro",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        }
+      ],
+      "rackId": "perchero-14",
+      "shape": "tank",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0042",
+      "name": "Pack 2 calcetines tobilleros",
+      "category": "basicos",
+      "price": 7.9,
+      "currency": "USD",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "gris",
+          "hex": "#8a8a8a"
+        }
+      ],
+      "rackId": "perchero-14",
+      "shape": "socks",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0043",
+      "name": "Zoe Nº1 · Brisa de mar",
+      "category": "perfumes",
+      "price": 49.9,
+      "currency": "USD",
+      "sizes": [
+        "30 ml",
+        "50 ml",
+        "100 ml"
+      ],
+      "colors": [],
+      "rackId": "perfumeria",
+      "shape": "perfume",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0044",
+      "name": "Zoe Nº2 · Cítrico & Té blanco",
+      "category": "perfumes",
+      "price": 44.9,
+      "currency": "USD",
+      "sizes": [
+        "30 ml",
+        "50 ml",
+        "100 ml"
+      ],
+      "colors": [],
+      "rackId": "perfumeria",
+      "shape": "perfume",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0045",
+      "name": "Zoe Nº3 · Coco & Vainilla",
+      "category": "perfumes",
+      "price": 52.9,
+      "currency": "USD",
+      "sizes": [
+        "50 ml",
+        "100 ml"
+      ],
+      "colors": [],
+      "rackId": "perfumeria",
+      "shape": "perfume",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0046",
+      "name": "Zoe Nº4 · Peonía & Almizcle",
+      "category": "perfumes",
+      "price": 54.9,
+      "currency": "USD",
+      "sizes": [
+        "50 ml",
+        "100 ml"
+      ],
+      "colors": [],
+      "rackId": "perfumeria",
+      "shape": "perfume",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0047",
+      "name": "Zoe Nº5 · Flor de azahar",
+      "category": "perfumes",
+      "price": 46.9,
+      "currency": "USD",
+      "sizes": [
+        "30 ml",
+        "50 ml"
+      ],
+      "colors": [],
+      "rackId": "perfumeria",
+      "shape": "perfume",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0048",
+      "name": "Bruma corporal Zoe · Coco",
+      "category": "perfumes",
+      "price": 15.9,
+      "currency": "USD",
+      "sizes": [
+        "100 ml",
+        "200 ml"
+      ],
+      "colors": [],
+      "rackId": "perfumeria",
+      "shape": "spray",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0049",
+      "name": "Bolso tote de rafia",
+      "category": "bolsos",
+      "price": 39.9,
+      "currency": "USD",
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "natural",
+          "hex": "#e6d7b8"
+        },
+        {
+          "name": "negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "rackId": "bolsos",
+      "shape": "tote",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0050",
+      "name": "Bandolera mini de verano",
+      "category": "bolsos",
+      "price": 29.9,
+      "currency": "USD",
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "coral",
+          "hex": "#ee7d6b"
+        },
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "rackId": "bolsos",
+      "shape": "crossbody",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0051",
+      "name": "Clutch de lino",
+      "category": "bolsos",
+      "price": 24.9,
+      "currency": "USD",
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "arena",
+          "hex": "#d8c3a5"
+        },
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        }
+      ],
+      "rackId": "bolsos",
+      "shape": "clutch",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0052",
+      "name": "Capazo redondo de paja",
+      "category": "bolsos",
+      "price": 34.9,
+      "currency": "USD",
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "paja",
+          "hex": "#d9bf8c"
+        }
+      ],
+      "rackId": "bolsos",
+      "shape": "basket",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0053",
+      "name": "Shopper de rayas",
+      "category": "bolsos",
+      "price": 27.9,
+      "currency": "USD",
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "azul",
+          "hex": "#2f4b7c"
+        },
+        {
+          "name": "rojo",
+          "hex": "#b03a2e"
+        }
+      ],
+      "rackId": "bolsos",
+      "shape": "tote",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0054",
+      "name": "Bolso baguette de verano",
+      "category": "bolsos",
+      "price": 32.9,
+      "currency": "USD",
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "camel",
+          "hex": "#b07d4b"
+        },
+        {
+          "name": "verde",
+          "hex": "#4f6f52"
+        }
+      ],
+      "rackId": "bolsos",
+      "shape": "crossbody",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0055",
+      "name": "Sandalias planas de tiras",
+      "category": "zapatos",
+      "price": 29.9,
+      "currency": "USD",
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "colors": [
+        {
+          "name": "camel",
+          "hex": "#b07d4b"
+        },
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "rackId": "zapatos",
+      "shape": "sandal",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0056",
+      "name": "Sandalias de tacón con tiras",
+      "category": "zapatos",
+      "price": 45.9,
+      "currency": "USD",
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "colors": [
+        {
+          "name": "arena",
+          "hex": "#d8c3a5"
+        },
+        {
+          "name": "negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "rackId": "zapatos",
+      "shape": "heel",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0057",
+      "name": "Alpargatas de yute",
+      "category": "zapatos",
+      "price": 29.9,
+      "currency": "USD",
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "colors": [
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "marino",
+          "hex": "#1f2a44"
+        }
+      ],
+      "rackId": "zapatos",
+      "shape": "espadrille",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0058",
+      "name": "Zapatillas de lona",
+      "category": "zapatos",
+      "price": 25.9,
+      "currency": "USD",
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "colors": [
+        {
+          "name": "blanco",
+          "hex": "#f5f5f0"
+        },
+        {
+          "name": "rosa",
+          "hex": "#e3a8a8"
+        }
+      ],
+      "rackId": "zapatos",
+      "shape": "sneaker",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0059",
+      "name": "Bailarinas de punta redonda",
+      "category": "zapatos",
+      "price": 27.9,
+      "currency": "USD",
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "colors": [
+        {
+          "name": "negro",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "crema",
+          "hex": "#efe6d2"
+        }
+      ],
+      "rackId": "zapatos",
+      "shape": "flat",
+      "section": "mujer",
+      "season": "verano"
+    },
+    {
+      "id": "zoe-0060",
+      "name": "Chanclas de playa",
+      "category": "zapatos",
+      "price": 12.9,
+      "currency": "USD",
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "colors": [
+        {
+          "name": "turquesa",
+          "hex": "#3fb7b0"
+        },
+        {
+          "name": "coral",
+          "hex": "#ee7d6b"
+        }
+      ],
+      "rackId": "zapatos",
+      "shape": "flipflop",
+      "section": "mujer",
+      "season": "verano"
+    }
+  ]
+}

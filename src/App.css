@@ -1,0 +1,500 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #1c1c1e;
+  color: #f2efe9;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.app header {
+  text-align: center;
+}
+
+.app h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.app p {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+.game-canvas {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  aspect-ratio: 960 / 640;
+  border-radius: 4px;
+  outline: none;
+}
+
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 1280px;
+}
+
+/* El lienzo nunca supera la altura de la pantalla (170px de margen para el encabezado). */
+.layout .stage {
+  --reserve: 170px;
+  position: relative;
+  flex: 1 1 600px;
+  min-width: 0;
+  max-width: min(960px, max(320px, calc((100vh - var(--reserve)) * 1.5)));
+}
+
+.panel {
+  flex: 0 1 300px;
+  min-width: 260px;
+  background: #2a2a2d;
+  border-radius: 4px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.panel--empty p {
+  margin: 0;
+  font-size: 0.9rem;
+  opacity: 0.6;
+}
+
+.panel h2 {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.panel ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.panel li {
+  border-top: 1px solid #3d3d41;
+  padding-top: 10px;
+}
+
+.item-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+.item-price {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.item-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+  font-size: 0.75rem;
+  opacity: 0.75;
+}
+
+.swatches {
+  display: flex;
+  gap: 4px;
+}
+
+.swatches i {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.panel-note {
+  margin: 0;
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+.music-toggle {
+  margin-top: 10px;
+  padding: 6px 14px;
+  font: inherit;
+  font-size: 0.8rem;
+  color: inherit;
+  background: transparent;
+  border: 1px solid #5a5a5f;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.music-toggle:hover,
+.music-toggle[aria-pressed='true'] {
+  border-color: #f5b301;
+}
+
+.side {
+  flex: 0 1 300px;
+  min-width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.side .panel {
+  flex: none;
+  min-width: 0;
+  max-height: 340px;
+  overflow-y: auto;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.chip {
+  font: inherit;
+  font-size: 0.72rem;
+  color: inherit;
+  background: transparent;
+  border: 1px solid #5a5a5f;
+  border-radius: 4px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+
+.chip.is-selected {
+  background: #f2efe9;
+  color: #1c1c1e;
+  border-color: #f2efe9;
+}
+
+.swatch {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+}
+
+.swatch.is-selected {
+  outline: 2px solid #f5b301;
+  outline-offset: 2px;
+}
+
+.add-btn {
+  margin-top: 10px;
+  width: 100%;
+  font: inherit;
+  font-size: 0.8rem;
+  padding: 6px;
+  color: #1c1c1e;
+  background: #f2efe9;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #ffffff;
+}
+
+.bag-count {
+  opacity: 0.6;
+}
+
+.bag-meta {
+  margin-top: 2px;
+  font-size: 0.75rem;
+  opacity: 0.65;
+  text-transform: capitalize;
+}
+
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+  font-size: 0.85rem;
+}
+
+.qty button:not(.link-btn) {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid #5a5a5f;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.qty button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.link-btn {
+  margin-left: auto;
+  padding: 0;
+  font: inherit;
+  font-size: 0.75rem;
+  color: #f5b301;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.bag > .link-btn {
+  margin: 12px 0 0;
+}
+
+.bag-total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid #5a5a5f;
+}
+
+.try-list {
+  gap: 6px;
+  font-size: 0.85rem;
+}
+
+.item-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.item-color {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.72rem;
+  opacity: 0.6;
+  text-transform: capitalize;
+}
+
+.thumb {
+  flex: none;
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e9e4da;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.thumb--sm {
+  width: 52px;
+  height: 52px;
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.receipt {
+  gap: 6px;
+  font-size: 0.82rem;
+}
+
+.receipt li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  text-transform: none;
+}
+
+.receipt li span:last-child {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.fine-print {
+  margin-top: 8px;
+  font-size: 0.72rem;
+  opacity: 0.55;
+}
+
+/* ---------- Táctil y móvil ---------- */
+
+.hint-touch {
+  display: none;
+}
+
+.joystick {
+  display: none;
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  background: rgba(28, 28, 30, 0.22);
+  border: 2px solid rgba(28, 28, 30, 0.5);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.joystick-knob {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 46px;
+  height: 46px;
+  margin: -23px 0 0 -23px;
+  border-radius: 50%;
+  background: rgba(28, 28, 30, 0.7);
+  pointer-events: none;
+}
+
+button {
+  touch-action: manipulation; /* sin zoom por doble toque */
+}
+
+@media (pointer: coarse) {
+  .joystick {
+    display: block;
+  }
+  .hint-keys {
+    display: none;
+  }
+  .hint-touch {
+    display: inline;
+  }
+  .chip {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+  .swatch {
+    width: 28px;
+    height: 28px;
+  }
+  .qty button:not(.link-btn) {
+    width: 34px;
+    height: 34px;
+  }
+  .add-btn {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Móvil en vertical: el mapa queda fijo arriba y los paneles se desplazan debajo. */
+@media (max-width: 700px) {
+  .app {
+    padding: 8px;
+    gap: 8px;
+  }
+  .app h1 {
+    font-size: 1.3rem;
+  }
+  .layout {
+    gap: 10px;
+  }
+  .layout .stage {
+    --reserve: 0px;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    flex-basis: 100%;
+    max-width: none;
+    padding-bottom: 6px;
+    background: #1c1c1e;
+  }
+  /* El joystick va debajo del mapa para no taparlo. */
+  .joystick {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    width: 100px;
+    height: 100px;
+    margin: 8px auto 0;
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.45);
+  }
+  .joystick-knob {
+    width: 42px;
+    height: 42px;
+    margin: -21px 0 0 -21px;
+    background: rgba(255, 255, 255, 0.75);
+  }
+  .side {
+    flex-basis: 100%;
+  }
+  .side .panel {
+    max-height: none;
+  }
+}
+
+/* Móvil en horizontal: encabezado mínimo para que el mapa ocupe la altura. */
+@media (max-height: 500px) {
+  .layout .stage {
+    --reserve: 80px;
+  }
+  .app {
+    padding: 8px;
+    gap: 6px;
+  }
+  .app h1,
+  .app header p {
+    display: none;
+  }
+  .music-toggle {
+    margin-top: 0;
+  }
+}
+
+.tagline {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.7rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
