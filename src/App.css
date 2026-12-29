@@ -498,3 +498,116 @@ button {
   text-transform: uppercase;
   opacity: 0.6;
 }
+
+/* ---------- Pantalla de bienvenida ---------- */
+
+.welcome {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+  background: radial-gradient(ellipse at 50% 30%, #2d2a27 0%, #1c1c1e 70%);
+}
+
+.welcome-card {
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  animation: welcome-in 0.5s ease-out both;
+}
+
+.welcome h1 {
+  margin: 0;
+  font-size: 3.4rem;
+  font-weight: 400;
+  letter-spacing: 0.5em;
+  text-indent: 0.5em; /* compensa el espacio final del letter-spacing */
+  text-transform: uppercase;
+}
+
+.welcome-tagline {
+  margin: 8px 0 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: #d9c7a3;
+}
+
+.welcome-text {
+  margin: 28px 0 0;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+.welcome-tips {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.9rem;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+}
+
+.welcome-tips li::before {
+  content: '•';
+  margin-right: 10px;
+  color: #f5b301;
+}
+
+.welcome-play {
+  margin-top: 28px;
+  width: 100%;
+  padding: 14px;
+  font: inherit;
+  font-size: 1.05rem;
+  letter-spacing: 0.3em;
+  text-indent: 0.3em;
+  text-transform: uppercase;
+  color: #1c1c1e;
+  background: #f2efe9;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.welcome-play:hover {
+  background: #ffffff;
+  transform: translateY(-1px);
+}
+
+.welcome-play:focus-visible {
+  outline: 3px solid #f5b301;
+  outline-offset: 3px;
+}
+
+.welcome-note {
+  display: block;
+  margin-top: 16px;
+  font-size: 0.72rem;
+  opacity: 0.5;
+}
+
+@keyframes welcome-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .welcome-card {
+    animation: none;
+  }
+}
